@@ -1,0 +1,19 @@
+# Private notes — not for publication
+README.internal.md
+
+# Flutter / Dart
+**/.dart_tool/
+**/.packages
+**/build/
+*.iml
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+
+# Env / secrets
+.env
+.env.*
