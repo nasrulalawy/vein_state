@@ -1,18 +1,34 @@
 # Private notes — not for publication
 README.internal.md
 
-# Flutter / Dart
-**/.dart_tool/
-**/.packages
-**/build/
-*.iml
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.buildlog/
+.history
+.svn/
 
-# IDE
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
 .idea/
+
+# VS Code
 .vscode/
 
-# OS
-.DS_Store
+# Flutter/Dart/Pub related
+# Package root should not commit pubspec.lock (dart.dev guidance).
+/pubspec.lock
+**/doc/api/
+.dart_tool/
+.flutter-plugins-dependencies
+/build/
+/coverage/
 
 # Env / secrets
 .env

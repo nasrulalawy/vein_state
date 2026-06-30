@@ -1,9 +1,9 @@
 name: vein_state
 description: "Vein — reactive state architecture for Flutter."
 version: 0.1.0
-homepage: https://github.com/vein-state/vein_state
-repository: https://github.com/vein-state/vein_state
-issue_tracker: https://github.com/vein-state/vein_state/issues
+homepage: https://github.com/nasrulalawy/vein_state
+repository: https://github.com/nasrulalawy/vein_state
+issue_tracker: https://github.com/nasrulalawy/vein_state/issues
 
 environment:
   sdk: ^3.12.2

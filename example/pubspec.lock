@@ -203,10 +203,10 @@ packages:
   vein_state:
     dependency: "direct main"
     description:
-      path: "../packages/vein_state"
+      path: ".."
       relative: true
     source: path
-    version: "0.0.1"
+    version: "0.1.0"
   vm_service:
     dependency: transitive
     description:
